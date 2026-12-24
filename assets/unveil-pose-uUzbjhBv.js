@@ -1,0 +1,1 @@
+var e={wide:{covered:{from:[4.35,1.05,5.05],to:[-1.3,.47,0]},open:{from:[3.7,.95,4.9],to:[-2.15,.42,-.62]}},tall:{covered:{from:[5.6,1.35,6],to:[-1.28,.95,0]},open:{from:[5,1.15,5.6],to:[-1.28,.8,0]}}},t=t=>t>=1?e.wide:e.tall;export{t as n,e as t};

@@ -1,4 +1,5 @@
 AutoPilot používa tieto knižnice a písmo. Ďakujeme ich autorom.
+Zvuk odhalenia vzniká priamo v aplikácii z upraveného šumu, žiadna nahrávka v nej nie je. Model auta a plachta vznikli pre AutoPilot.
 
 @fontsource/barlow 5.3.1 (OFL-1.1)
 

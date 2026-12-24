@@ -4,20 +4,36 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>AutoPilot</title>
-    <meta name="description" content="Súkromná kniha áut. Údaje zostávajú v tomto zariadení." />
-    <meta name="theme-color" content="#0f1113" />
+    <meta name="description" content="Súkromná garáž a kniha áut. Záznamy zostávajú v tomto zariadení." />
+    <meta name="theme-color" content="#0c0c0c" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="AutoPilot" />
+    <meta name="format-detection" content="telephone=no" />
     <meta name="robots" content="noindex" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./icon-64.png" type="image/png" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <!-- Tmavý štart ikony na ploche iPhonu. Bez týchto obrázkov by sa mihla biela obrazovka. -->
+    <link rel="apple-touch-startup-image" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./start/1320x2868.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./start/1206x2622.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./start/1260x2736.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./start/1290x2796.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./start/1179x2556.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./start/1284x2778.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./start/1170x2532.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./start/1125x2436.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./start/1242x2688.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="./start/828x1792.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="./start/750x1334.png" />
     <script>try { document.documentElement.dataset.theme = localStorage.getItem('autopilot-theme') || 'dark'; } catch {}</script>
-    <style>.start-help{opacity:0;color:#eceeed;background:#0f1113;max-width:34rem;margin:20vh auto 0;padding:0 1.5rem;font:18px/1.5 system-ui,sans-serif;animation:.3s 6s forwards start-help}@keyframes start-help{to{opacity:1}}</style>
-    <script type="module" crossorigin src="./assets/index-72izZDvX.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BCJ1Q9PI.css">
+    <style>html{background:#0c0c0c}html[data-theme=light]{background:#e3e3e0}.start-help{opacity:0;color:#f1f0ed;max-width:34rem;margin:20vh auto 0;padding:0 1.5rem;font:18px/1.5 system-ui,sans-serif;animation:.3s 8s forwards start-help}html[data-theme=light] .start-help{color:#191918}@keyframes start-help{to{opacity:1}}</style>
+    <script type="module" crossorigin src="./assets/index-By_MDjxh.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D7qn6kiK.css">
   </head>
   <body>
-    <div id="root"><p class="start-help">AutoPilot sa nepodarilo spustiť. Potrebuje Safari 16.4 alebo novšie, prípadne aktuálny Chrome, Edge či Firefox. Aktualizuj prehliadač a otvor stránku znova.</p></div>
+    <div id="root"><p class="start-help">AutoPilot sa nepodarilo spustiť. Potrebuje iOS 16.4, Safari 16.4 alebo novšie, prípadne aktuálny Chrome, Edge či Firefox. Aktualizuj prehliadač a otvor stránku znova.</p></div>
     <noscript>AutoPilot potrebuje zapnutý JavaScript.</noscript>
   </body>
 </html>
